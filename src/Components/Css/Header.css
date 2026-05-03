@@ -1,0 +1,154 @@
+body {
+  margin: 0;
+  font-family: Helvetica, Arial, sans-serif;
+  background-color: #f0f2f5;
+}
+
+.header-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 56px;
+  width: 100%;
+  background-color: #ffffff;
+  padding: 0 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  width: 25%;
+}
+
+.fb-logo {
+  background-color: #1877f2;
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  background-color: #f0f2f5;
+  padding: 10px 12px;
+  border-radius: 20px;
+  margin-left: 8px;
+  width: 70%;
+}
+
+.search-icon-svg {
+  color: #65676b;
+  font-size: 20px;
+}
+
+.header-search {
+  border: none;
+  background: transparent;
+  outline: none;
+  margin-left: 8px;
+  font-size: 15px;
+  width: 100%;
+}
+
+.header-center {
+  display: flex;
+  justify-content: center;
+  height: 100%;
+  width: 45%;
+}
+
+.nav-tab {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 20%;
+  cursor: pointer;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s;
+}
+
+.nav-tab svg {
+  font-size: 28px;
+  color: #65676b;
+}
+
+.nav-tab:hover:not(.active) {
+  background-color: #f2f2f2;
+  border-radius: 8px;
+}
+
+.nav-tab.active {
+  border-bottom: 3px solid #1877f2;
+}
+
+.nav-tab.active svg {
+  color: #1877f2;
+}
+
+.header-right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 25%;
+  gap: 8px;
+}
+
+.circle-btn {
+  background-color: #e4e6eb;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+}
+
+.circle-btn svg {
+  font-size: 20px;
+  color: #050505;
+}
+
+.badge {
+  background-color: #e41e3f;
+  color: white;
+  font-size: 11px;
+  padding: 1px 5px;
+  border-radius: 10px;
+  position: absolute;
+  top: -2px;
+  right: -2px;
+}
+
+.profile-pic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.profile-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.main-content {
+  min-height: calc(100vh - 56px);
+  width: 100%;
+}

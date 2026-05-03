@@ -1,0 +1,128 @@
+.feed-container {
+  width: 50%;
+  padding: 16px 0;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stories-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.story-card {
+  width: 110px;
+  height: 200px;
+  border-radius: 10px;
+  position: relative;
+  background-size: cover;
+}
+
+.story-card.create {
+  background: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding-bottom: 10px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.plus-circle {
+  width: 32px;
+  height: 32px;
+  background: #1877f2;
+  color: white;
+  border-radius: 50%;
+  border: 4px solid white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: 35px;
+}
+
+.story-avatar {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 32px;
+  height: 32px;
+  border: 3px solid #1877f2;
+  border-radius: 50%;
+  background: #ccc;
+}
+
+.story-card p {
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  margin-left: 10px;
+}
+
+.story-card.create p { color: black; }
+
+.post-box {
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.post-top {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.user-avatar-small {
+  width: 40px;
+  height: 40px;
+  background: #ddd;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.post-top input {
+  flex: 1;
+  background: #f0f2f5;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+  outline: none;
+}
+
+.post-sep {
+  border: none;
+  border-top: 1px solid #e4e6eb;
+  margin: 10px 0;
+}
+
+.post-actions {
+  display: flex;
+  justify-content: space-around;
+}
+
+.action {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 8px;
+  color: #65676b;
+  font-weight: 600;
+}
+
+.action:hover {
+  background: #f2f2f2;
+}
+
+.action svg {
+  font-size: 24px;
+}

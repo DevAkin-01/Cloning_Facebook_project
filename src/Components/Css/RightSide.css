@@ -1,0 +1,90 @@
+.right-container {
+  width: 28%;
+  padding: 15px;
+  height: calc(100vh - 56px);
+  position: sticky;
+  top: 56px;
+}
+
+.title-text {
+  color: #65676b;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.ad-box {
+  padding: 8px 0;
+  color: #65676b;
+  font-size: 14px;
+}
+
+.divider-line {
+  border: none;
+  border-top: 1px solid #ced0d4;
+  margin: 15px 0;
+}
+
+.request-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.see-all-link {
+  color: #0064d1;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.friend-card {
+  display: flex;
+  gap: 12px;
+}
+
+.friend-img-circle {
+  width: 60px;
+  height: 60px;
+  background-color: #ddd;
+  border-radius: 50%;
+}
+
+.friend-name {
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.button-group {
+  display: flex;
+  gap: 8px;
+}
+
+.blue-btn {
+  background-color: #1877f2;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.gray-btn {
+  background-color: #e4e6eb;
+  color: #050505;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.birthday-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  font-size: 14px;
+}
